@@ -6,7 +6,7 @@ A: I can code independently. B: I can code under supervision. C: I have little o
 
 1. LLM: B
 2. Deep Learning: C
-3. AI: B
+3. AI: A
 4. Machine Learning: C
 
 My main area of experience is cybersecurity. I am still learning more about AI, LLMs and machine learning.
